@@ -1,0 +1,20 @@
+# --- Python Related ---
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+venv/
+env/
+.env
+
+# --- Streamlit Related ---
+.streamlit/
+
+
+
+# --- Logs ---
+logs/*.log
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
